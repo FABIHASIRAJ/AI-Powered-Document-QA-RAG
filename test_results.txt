@@ -1,0 +1,83 @@
+DOCUMENT Q&A ASSISTANT - TEST RESULTS
+==================================================
+
+
+Question: What attendance is required?
+Most relevant document(s):
+1. Students must maintain at least 75% attendance to complete a course.
+Similarity distance: 0.7786
+--------------------------------------------------
+
+Question: When are assignments due?
+Most relevant document(s):
+1. Assignments must be submitted by Sunday at 11:59 PM every week.
+Similarity distance: 0.4926
+--------------------------------------------------
+
+Question: Can I get a refund for my course?
+Most relevant document(s):
+1. Course refunds are available within 14 days of enrollment.
+Similarity distance: 0.5900
+--------------------------------------------------
+
+Question: What attendance is required to complete a course?
+Most relevant document(s):
+1. Students must maintain at least 75% attendance to complete a course.
+Similarity distance: 0.5929
+--------------------------------------------------
+
+Question: When do I need to submit my assignments?
+Most relevant document(s):
+1. Assignments must be submitted by Sunday at 11:59 PM every week.
+Similarity distance: 0.5151
+--------------------------------------------------
+
+Question: How many days do I have to withdraw from a course?
+Most relevant document(s):
+1. Students can withdraw from a course within 7 days of enrollment.
+Similarity distance: 0.2853
+--------------------------------------------------
+
+Question: When are the final exams conducted?
+Most relevant document(s):
+1. Final exams are conducted at the end of each semester.
+Similarity distance: 0.3275
+--------------------------------------------------
+
+Question: How can I receive my course certificate?
+Most relevant document(s):
+1. Students receive a certificate after successfully completing a course.
+Similarity distance: 0.5506
+--------------------------------------------------
+
+Question: Can I get a refund after enrolling in a course?
+Most relevant document(s):
+1. Course refunds are available within 14 days of enrollment.
+Similarity distance: 0.5230
+--------------------------------------------------
+
+Question: What happens if I submit my assignment late?
+Most relevant document(s):
+1. Late assignments may receive a grade penalty.
+Similarity distance: 0.6238
+--------------------------------------------------
+
+Question: How can I enroll in an  courses?
+Most relevant document(s):
+1. Students can enroll in courses through the online education portal.
+Similarity distance: 0.7056
+--------------------------------------------------
+
+Question: How long does an online course usually last?
+Most relevant document(s):
+1. The standard duration of an online course is 8 weeks.
+Similarity distance: 0.2261
+--------------------------------------------------
+
+Question: What factors are used to calculate course grades?
+Most relevant document(s):
+1. Course grades are based on assignments, quizzes, and final examinations.
+Similarity distance: 0.4194
+--------------------------------------------------
+
+Testing completed.
