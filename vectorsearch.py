@@ -32,4 +32,4 @@ distances, indices = index.search(query_vector, k=1)
 # Get matching document
 result = documents[indices[0][0]]
 
-print("Most relevant document:", result)
+print("Most relevant document:", result)                                                           
